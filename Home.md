@@ -1,9 +1,9 @@
-|**Programmable Web Project** <br/>   *Spring 2019*||
+|**Programmable Web Project** <br/>   *Spring 2020*||
 |:--------------------------------------: |:----| 
-|**Group Number**|     |                        
+|**World Betterers**|     |                        
 |**Project title** |    |                       
-|Author 1 name|         |                 
-|Author 2 name|         |                
+|Toni Kuosmanen|         |                 
+|Janne Eskola|         |                
 |Author 3 name|         |                   
 |Author 4 name|         |                               
 |Evaluation mode |      |                   
