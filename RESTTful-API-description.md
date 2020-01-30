@@ -137,11 +137,15 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 ---
 
+[[https://github.com/tokuosma/PWP2020/blob/master/docs/img/Entities.png|alt=climate_cook_entities]]
 
+The API allows the user to browse through recipes and get an estimate for the carbon footprint of each recipe. The API also allows users to add new recipes and update existing ones. The recipes are divided into categories. If the user finds a recipe she happens to like but that has a high carbon footprint, she can easily search for a similar recipe within the same category that is more environmentally friendly. The users can also post ratings for the recipes.
 
-:pencil2: *Write here your text and draw the diagram*
+Each recipe contains several ingredients. Each ingredient acts as a link between the recipe and the food items that have been added to the service, also defining the quantity of food item that is required. The food items contain, in addition to the name of the item, information about the environmental impact of the item. The most important piece of information is the estimated amount of CO2 generated per unit of the food item. The total carbon emissions of a recipe are calculated as the sum of emissions of each product: 
 
+![](http://chart.apis.google.com/chart?cht=tx&chl=\sum_{}Quantity*EmissionPerUnit)
 
+Food items can also be added and modified. Like the recipes, the food items are also divided into different categories (eg. dairy products, vegetables). In addition to the carbon footprint, additional information, such as if the food item is vegan or not, is also stored. 
 
 ## API uses
 ---
