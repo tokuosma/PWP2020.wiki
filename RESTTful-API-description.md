@@ -227,15 +227,29 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: *Write here your text*
+The inspiration was for the ClimateCook API was the [SYKE Climate Diet API](https://ilmastodieetti.ymparisto.fi/ilmastodieetti/swagger/ui/index#!). The API allow user to calculate an estimate of their total carbon footprint. In addition to food-related emissions, estimates for the carbon footprint caused by consumption habits, transportation, and housing can also be obtained. 
 
+The Climate Diet API is a pure REST API. The API does not utilize hypermedia. The client sends request where the query parameters contain information about their dietary habits and the API sends a response JSON that contains an estimate of the carbon footprint. Example response for the Food Calculator is shown below:
 
+**Example response**
+
+`
+{
+  "Dairy": 759.6675,
+  "Meat": 393.991925487465,
+  "Plant": 511.035419990481,
+  "Restaurant": 338.177044140142,
+  "Total": 2002.87188961809
+}
+`
+
+SYKE also hosts a [website client](https://ilmastodieetti.ymparisto.fi/ilmastodieetti/) for the API. The website offers a direct graphical interface to the API and allows the user to access most of the resources offered by the API. 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|API design|Toni Kuosmanen|5h| 
+|Documentation/Wiki|Toni Kuosmanen|3h| 
 |||| 
 |||| 
 |||| 
