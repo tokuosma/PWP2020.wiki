@@ -186,7 +186,9 @@ In this section you can get a maximum of <strong>2 points</strong>
 
 
 
-:pencil2: *Write here your text*
+This API can be added to apps that offer recipes to users for added functionality. Apps such as Mealime offer meal ideas to users and the user can quickly add the required ingredients to their shopping list. With this API, the app can be easily improved to allow for more environmentally friendly meal offers to the user. This is done by searching the database for recipes with low enough carbon footprint using the GET capabilities of the API. The recipes offered can be filtered even further if the app user is vegan, lactose intolerant and so on so that the recipes offered are suitable to the user.
+
+Other potential use case for this API is with carbon footprint calculator applications. The API can be used to add environmentally friendly meal suggestions to these apps. This can raise awareness of environmental effects of cooking and giving concrete options for app users to reduce their own carbon footprint, making them much more likely to do it.
 
 
 
