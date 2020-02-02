@@ -254,6 +254,6 @@ SYKE also hosts a [website client](https://ilmastodieetti.ymparisto.fi/ilmastodi
 |:------: |:----------:|:----------------:|
 |API design|Toni Kuosmanen|5h| 
 |Documentation/Wiki|Toni Kuosmanen|3h| 
-|||| 
-|||| 
+|API design|Janne Eskola|3h| 
+|Documentation|Janne Eskola|2h| 
 |||| 
