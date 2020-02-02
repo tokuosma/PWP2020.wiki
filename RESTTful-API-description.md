@@ -118,6 +118,10 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
+The purpose of this API is to allow its users to calculate the carbon emissions aka. the carbon footprint of their meals. It also allows users to discover new recipes and upload their own. The recipes are groups of ingredients, which in turn are a certain amount or quantity of food item. Each food item has a set amount of carbon emissions from which the carbon emissions of a recipe are calculated. Food items and recipes are also categorized by whether they are vegan, contain gluten and similar categories. This API is useful to raise awareness of environmental choices in cooking food or eating out and help people lower their carbon footprint.
+
+With this API, clients can suggest meal options with certain attributes to users, such as carbon footprint lower than certain threshold, made with certain ingredients etc. Applications that offer recipes already exist, and sometimes these apps are integrated to shopping list apps, making it easy to add the ingredients to a shopping list. This API can add the environmental aspect to these apps by suggesting meals that are environmentally friendly.
+
 ---
 <details>
 <summary>
