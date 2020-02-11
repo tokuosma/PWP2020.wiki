@@ -105,17 +105,61 @@ You can get a maximum of 3 points after completing this section.
 </details>
 
 ---
-
-:pencil2: *The table can have the following structure*
-
+### Recipe
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+id | integer |  |  | PK, UNIQUE, NOTNULL | Ratings, Ingredients
+recipe_category_id |  |  |  | FK | RecipeCategories
+name | string(64) |  |  | NOTNULL | 
+ |  |  |  |  | 
+### RecipeCategories
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+id | integer |  |  | PK, UNIQUE, NOTNULL | Recipes
+name | string(64) |  |  | NOTNULL | 
+ |  |  |  |  | 
+### Ratings
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+id | integer |  |  | PK, UNIQUE, NOTNULL | 
+recipe_id | integer |  |  | FK, NOTNULL | Recipes
+rating | integer | RANGE(1,5) |  | NOTNULL | 
+comment | string(2048) |  |  |  | 
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+### Ingredients
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+id | integer |  |  | PK, UNIQUE, NOTNULL | 
+recipe_id | integer |  |  | FK, NOTNULL | Recipes
+food_item_id | integer |  |  | FK, NOTNULL | FoodItems
+food_item_equivalent_id | integer |  |  | FK, NOTNULL | FoodItemEquivalents
+quantity | float |  |  | NOTNULL | 
+
+### FoodItems
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+id | integer |  |  | PK, UNIQUE, NOTNULL | Ingredients, FoodItemEquivalents
+food_item_category_id | integer |  |  | FK, NOTNULL | FoodItemCategories
+name | string(128) |  |  | NOTNULL | 
+emission_per_kg | float |  | CO2 emission per kilogram of item | NOTNULL | 
+vegan | bool |  |  | NOTNULL, DEFAULT=0 | 
+organic | bool |  |  | NOTNULL, DEFAULT=0 | 
+domestic | bool |  |  | NOTNULL, DEFAULT=0 | 
+
+### FoodItemEquivalents
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+id | integer |  |  | PK, UNIQUE, NOTNULL | Ingredients
+food_item_id | integer |  |  | FK, UNIQUE(Rank:1),NOTNULL | FoodItems
+unit_type | integer |  | Enumerable unit type (kg, g, l, ml, etc.) | UNIQUE(Rank:2), NOTNULL | 
+conversion_factor | float |  | Conversion factor for converting unit to kg | NOTNULL | 
+
+### FoodItemCategories
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+id | integer |  |  | PK, UNIQUE, NOTNULL | FoodItems
+name | string(64) |  |  | NOTNULL | 
+
 [[https://github.com/tokuosma/PWP2020/blob/master/docs/img/db_schema.png|alt=climatecook_db]]
 
 ## Database implementation
