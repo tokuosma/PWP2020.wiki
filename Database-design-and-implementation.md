@@ -116,6 +116,7 @@ You can get a maximum of 3 points after completing this section.
 ||||||| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
+[[https://github.com/tokuosma/PWP2020/blob/master/docs/img/db_schema.png|alt=climatecook_db]]
 
 ## Database implementation
 ---
