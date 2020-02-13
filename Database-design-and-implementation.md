@@ -133,7 +133,7 @@ id | integer |  |  | PK, UNIQUE, NOTNULL |
 recipe_id | integer |  |  | FK, NOTNULL | Recipes
 food_item_id | integer |  |  | FK, NOTNULL | FoodItems
 food_item_equivalent_id | integer |  |  | FK, NOTNULL | FoodItemEquivalents
-quantity | float |  |  | NOTNULL | 
+quantity | float | > 0  |  | NOTNULL | 
 
 ### FoodItems
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
