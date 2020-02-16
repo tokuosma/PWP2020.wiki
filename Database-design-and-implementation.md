@@ -106,6 +106,9 @@ You can get a maximum of 3 points after completing this section.
 
 ---
 ### Recipe
+The table stores the recipes. Recipes consist of a name and several Ingredients. Recipes can
+belong to a recipe category and ratings can be added to each recipe.
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 id | integer |  |  | PK, UNIQUE, NOTNULL | Ratings, Ingredients
@@ -113,12 +116,18 @@ recipe_category_id |  |  |  | FK | RecipeCategories
 name | string(64) |  |  | NOTNULL | 
  |  |  |  |  | 
 ### RecipeCategories
+The table contains recipe categories which are used to group different recipies together.
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 id | integer |  |  | PK, UNIQUE, NOTNULL | Recipes
 name | string(64) |  |  | NOTNULL | 
  |  |  |  |  | 
+
 ### Ratings
+The table contains ratings of the recipes. Ratings consist of a numerical value (1-5) and
+a comment text.
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 id | integer |  |  | PK, UNIQUE, NOTNULL | 
@@ -127,6 +136,9 @@ rating | integer | RANGE(1,5) |  | NOTNULL |
 comment | string(2048) |  |  |  | 
 
 ### Ingredients
+The table contains the ingredients that are attached to recipes. Ingredients define the type 
+and quantity of food items in a recipe. 
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 id | integer |  |  | PK, UNIQUE, NOTNULL | 
@@ -136,6 +148,9 @@ food_item_equivalent_id | integer |  |  | FK, NOTNULL | FoodItemEquivalents
 quantity | float | > 0  |  | NOTNULL | 
 
 ### FoodItems
+Food items table contain the different type of food items that can be used as ingredients.
+The carbon estimated carbon emissions per kilogram of food item is also stored in this table.
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 id | integer |  |  | PK, UNIQUE, NOTNULL | Ingredients, FoodItemEquivalents
@@ -147,6 +162,9 @@ organic | bool |  |  | NOTNULL, DEFAULT=0 |
 domestic | bool |  |  | NOTNULL, DEFAULT=0 | 
 
 ### FoodItemEquivalents
+The table contains conversion factors that are used to convert the units commonly used
+in recipes to kilograms. Equivalents are defined separately for each food item. 
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 id | integer |  |  | PK, UNIQUE, NOTNULL | Ingredients
@@ -155,11 +173,14 @@ unit_type | integer |  | Enumerable unit type (kg, g, l, ml, etc.) | UNIQUE(Rank
 conversion_factor | float |  | Conversion factor for converting unit to kg | NOTNULL | 
 
 ### FoodItemCategories
+The table contains categories for food items. Every food item must belong to some category. 
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 id | integer |  |  | PK, UNIQUE, NOTNULL | FoodItems
 name | string(64) |  |  | NOTNULL | 
 
+### Database diagram
 [[https://github.com/tokuosma/PWP2020/blob/master/docs/img/db_schema.png|alt=climatecook_db]]
 
 ## Database implementation
@@ -295,6 +316,6 @@ In this section you can get a maximum of 3.5 points.
 |:------: |:----------:|:----------------:|
 |Unit tests|Janne Eskola|4h| 
 |Documentation|Janne Eskola|3h| 
-|||| 
-|||| 
+|DB design & implementation|Toni Kuosmanen|4h| 
+|Unit tests|Toni Kuosmanen|4h| 
 |||| 
