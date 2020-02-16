@@ -293,8 +293,8 @@ In this section you can get a maximum of 3.5 points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Unit tests|Janne Eskola|4h| 
+|Documentation|Janne Eskola|3| 
 |||| 
 |||| 
 |||| 
