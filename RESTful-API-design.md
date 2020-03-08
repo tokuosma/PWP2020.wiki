@@ -83,7 +83,6 @@ You can get a maximum of 25 points after completing this section. More detailed 
 <li>Fill the table below with a description of the API resources</li>
 <li>Include a state diagram of your application, in which each resource is a state. Describe also the state transitions. To build this diagram you should reuse the diagram created in DL1. You can use online tools such as <a href="https://www.draw.io/">draw.io or <a href="https://www.lucidchart.com/">lucidchart</a> to create the diagrams. You have an example in the following image</li>
 </ol>
-<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/Forum_state_diagram.png"></img>
 
 
 </bloquote>
@@ -112,18 +111,27 @@ You can get a maximum of 2.5 points after completing this section.
 </details>
 
 ---
+### State diagram
 
-:pencil2: *This table might serve you as a guide*
+[[https://github.com/tokuosma/PWP2020/blob/master/docs/img/Resources.png|alt=climatecook_resources]]
 
-|  Resource name       | Resource url | Resource description |
+### Resources table
+
+| Resource | url | Description |
 |:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
-
-
-:pencil2: *Draw here your state machine diagram*
-
-
+| RecipeCollection | /api/recipes | Collection of all available recipes. New recipes can be added to the collection|
+| Recipe | /api/recipes/{recipe_id} | Represents a single recipe that can be viewed, updated or deleted. Also lists all ingredients of the recipe as separate items.|
+| RecipeCategoryCollection | /api/recipe-categories/ | Get existing recipe categories or add new categories|
+| RecipeCategory | /api/recipe-categories/{recipe_category_id} | Represents a single recipe category. |
+| RecipeCategoryRecipes | /api/recipe-categories/{recipe_category_id}/recipes | A collection of recipes within a specific category. New recipes can also be added to the category|
+| Ingredient | /api/recipes/{recipe_id}/ingredients/{ingredient_id} | Represents a single ingredient that can be viewed, updated or deleted|
+| FoodItemCollection | /api/food-items | A collection of all available food items. New food items can be added to the collection|
+| FoodItem | /api/food-items/{food_item_id} | Represents a single food item that can be viewed, edited or deleted. All the equivalents related to the food item are also returned as separate items|
+| FoodItemEquivalent | api/food-items/{food_item_id}/equivalents/{food_item_equivalent_id} | Represents a single food item equivalent that can be viewed, edited or deleted.|
+| FoodItemsWithEquivalents | api/food-item-equivalents/ | A collection of all food items listed together with their equivalents. Items cannot be added to this collection directly.|
+| FoodItemCategoryCollection | api/food-item-categories/ | A collection of all available food item categories. New catergories can be added to the collection|
+| FoodItemCategory | api/food-item-categories/{food_item_category_id} | Represents a single food item category that can be viewed, edited or deleted.|
+| FoodtemCategoryFoodItems | api/food-item-categories/{food_item_category_id}/food_items | A collection of food items belonging to a specific category. New food items can be added directly to the category.|
 
 ## Uniform interface
 
@@ -159,18 +167,21 @@ You can get a maximum of 1 points after completing this section.
 
 ___
 
-:pencil2: *This table might serve you as a guide*
-
-|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
-|:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
-
-~~:pencil2: *Do not forget to include the sequence diagram*~~
-
+| Resource | GET | POST | PUT | DELETE|
+|:-------: |:---:|:----:|:---:|:-----:|
+| RecipeCollection | Get all recipes | Add new recipe |  | |
+| Recipe | Get a single recipe | Add new ingredient to recipe | Update recipe | Delete recipe|
+| RecipeCategoryCollection | Get all recipe categories | Add new recipe category |  | |
+| RecipeCategory | Get a single recipe category |  | Update a recipe category | Delete a recipe category|
+| RecipeCategoryRecipes | Get all category recipes | Add new recipe to the category |  | |
+| Ingredient | Get a single ingredient |  | Edit an ingredient | Delete an ingredient|
+| FoodItemCollection | Get all food items | Add new food item |  | |
+| FoodItem | Get a single food item (and its equivalents) | Add new food item equivalent | Edit a food item | Delete a food item|
+| FoodItemEquivalent | Get a single equivalent |  | Edit equivalent | Delete equivalent|
+| FoodItemsWithEquivalents | Get all food item - equivalent pairs listed as separate items |  |  | |
+| FoodItemCategoryCollection | Get all food item categories | Add new food item category |  | |
+| FoodItemCategory | Get a single food item category |  | Edit category | Delete category|
+| FoodtemCategoryFoodItems | Get all food items within a specific category | Add new food item to a specific category |  | 
 
 ## API design
 
@@ -300,7 +311,7 @@ You can get a maximum of 8 points in this section:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+| Api design and documentation| Toni Kuosmanen | 8h | 
 |||| 
 |||| 
 |||| 
