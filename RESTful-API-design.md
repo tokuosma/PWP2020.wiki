@@ -318,6 +318,6 @@ You can get a maximum of 8 points in this section:
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 | Api design and documentation| Toni Kuosmanen | 8h | 
-|||| 
+|Api design and documentation|Janne Eskola|9.5h| 
 |||| 
 |||| 
