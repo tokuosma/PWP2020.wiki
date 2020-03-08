@@ -304,7 +304,13 @@ You can get a maximum of 8 points in this section:
 
 
 
-:pencil2: *Write here your text*
+**Uniform**: Only HTTP methods used are GET, PUT and DELETE. Each of these methods is used as expected, with PUT being used in place of POST.
+
+**Addressability**: All resources are divided into tables in the database, with each resource in a table having a unique id. This ensures that each resource can be uniquely identified and addressed through the appropriate URI.
+
+**Statelessness**: No client-side data storing is used in this API, and all HTTP requests work in isolation with no connection to each other. This ensures the statelessness of the system.
+
+**Connectedness**: All resources are reachable (and identifiable) from anywhere in the API. This can easily be seen from the API state diagram, which shows all the connections between the resources. No part of the API is isolated from any other part.
 
 
 
