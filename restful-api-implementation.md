@@ -72,11 +72,16 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 ---
 
+We decided to implement only the resources critical to the APIs performance. The implemented resources are listed below.
 
-
-:pencil2: *Write here your text*
-
-
+| Resource | url | Description | Methods |
+|:-------------------: |:------------:|:--------------------:|:---------------:|
+| RecipeCollection | /api/recipes | Collection of all available recipes. New recipes can be added to the collection. | GET, POST |
+| Recipe | /api/recipes/{recipe_id} | Represents a single recipe that can be viewed, updated or deleted. New ingredients can be added with post. Also lists all ingredients of the recipe as separate items.| GET, POST, PUT, DELETE |
+| Ingredient | /api/recipes/{recipe_id}/ingredients/{ingredient_id} | Represents a single ingredient that can be viewed, updated or deleted| GET, PUT, DELETE |
+| FoodItemCollection | /api/food-items | A collection of all available food items. New food items can be added to the collection| GET, POST |
+| FoodItem | /api/food-items/{food_item_id} | Represents a single food item that can be viewed, edited or deleted. All the equivalents related to the food item are also returned as separate items and new equivalents can be added with POST | GET, POST, PUT, DELETE |
+| FoodItemEquivalent | api/food-items/{food_item_id}/equivalents/{food_item_equivalent_id} | Represents a single food item equivalent that can be viewed, edited or deleted.| GET, PUT, DELETE |
 
 ## Resources implementation
 <details>
@@ -200,7 +205,7 @@ In this section you can get a maximum of <strong>14</strong> points:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+| API implementation | Toni Kuosmanen | 12h | 
 |||| 
 |||| 
 |||| 
