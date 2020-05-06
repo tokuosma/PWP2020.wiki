@@ -75,6 +75,10 @@ You can get a maximum of 1.0 points in this section:
 
 </details>
 
+The client is implemented as a webpage that runs under the same Flask application as the API. The client is accessed through http://hostname:port/client/.
+
+The climate cook client is a true hypermedia client. Apart from the client entry point, all the following content is generated from the data and hypermedia controls received from the API.
+
 ---
 
 ### Functional requirements
@@ -112,11 +116,7 @@ You can get a maximum of 2.0 points in this section:
 
 ---
 
-
-
-:pencil2: *Write here your text*
-
-
+Since the client is a hypermedia client, it exposes all the functionality exposed by the API. 
 
 ## Client design
 ### GUI layout
@@ -153,7 +153,7 @@ You can get a maximum of 1.5 points in this section:
 
 ---
 
-:pencil2: *Add your diagrams here*
+We utilize the basic bootstrap layout with a navbar and single main container. No diagrams were prepared.
 
 ### Screen workflow
 
@@ -190,7 +190,8 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Add your diagrams here*
+The client follows the resource map we drew for DL4, with each available action determined by the controls the resource contains. Additionally, the navbar offers the chance to quickly jump between the food item and recipe collection.
+
 
 ## Client implementation
 
@@ -265,13 +266,21 @@ Draw the screen workflow of your client (which are the possible screens that you
 </details>
 
 ---
+Client entry point 
 
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+[[https://github.com/tokuosma/PWP2020/blob/master/docs/img/client_entry.png|alt=client_entry]]
 
+The recipe collection
+
+[[https://github.com/tokuosma/PWP2020/blob/master/docs/img/client_recipes.png|alt=client_recipes]]
+
+Edit form for an ingredient
+
+[[https://github.com/tokuosma/PWP2020/blob/master/docs/img/client_edit_ingredient.png|alt=client_entry]]
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+| Client design and implementation | Toni Kuosmanen | 12h | 
 |||| 
 |||| 
 |||| 
