@@ -74,11 +74,9 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 ---
 
+While we managed to implement the core functionality, we had to drop several of the resources that could make the API more useful, including the ratings and product/food item categories. The addition of these missing resources would improve the usability of the API by allowing the user to easily search for similar recipes or food items. 
 
-
-:pencil2: *Write here your text*
-
-
+One glaring omission of our recipe API is that our recipes contain no instructions! Granted, while our focus was on giving the users of the API means to estimate their carbon footprint, the fact that no instructions are given for the recipes makes no sense. Still, this could be easily remedied by simply adding an extra text field to the Recipe entity.
 
 ## Lessons learnt
 
@@ -113,11 +111,7 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
-
-
-:pencil2: *Write here your text*
-
-
+While we had dealt with different many APIs before, we had not run into hypermedia before. We also learned a great deal about unit testing in Python and API testing in general. We now feel much more adept at designing and building our own APIs.
 
 ## Comments about the project
 
@@ -152,11 +146,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-
-
-:pencil2: *Write here your text*
-
-
+As stated before, we had worked with live APIs before, so the topic was not totally unfamiliar to us. Throughout the course, we faced no serious difficulties. The hardest part of the project was probably designing the resources our API would expose. Due to time constraints, we had to scale back our original plans. The most enjoyable part was probably creating the webpage client for the API. It was a thrill to see how, after completing the basic functions for accessing a collection or displaying a form, you could suddenly access the whole API through the client, with content created dynamically using the hypermedia. There were some usability issues for the client that we did not manage to solve though. For example, when the user tries to add a new ingredient to a recipe, she must choose a valid food item for the ingredient. We found no way to generate the form for the ingredient so that the user would automatically get a list of options containing the available food items. Of course, we could easily make a dedicated page for adding an ingredient and modify the script, so that a list food items would be retrieved from the proper resource but then we would no longer be relying on hypermedia controls alone. 
 
 ## Comments about the course
 
@@ -192,7 +182,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+Toni: Overall the course was really enjoyable and I feel like I've learned a lot. The only problems I had were related to the course schedule. We are expected to take three courses each period. With the bulk of the project work scheduled for period 4, I found myself in a difficult situation, where three out of four courses I took for the third period kept on going at the start of the fourth period. I would recommend that the course staff look into the possibility of tightening the course schedule so that it could be completed within one period.
 
 # Project management
 ---
