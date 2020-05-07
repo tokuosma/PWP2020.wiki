@@ -113,6 +113,7 @@ Discuss in this section the things that you would have done differently if you s
 
 While we had dealt with different many APIs before, we had not run into hypermedia before. We also learned a great deal about unit testing in Python and API testing in general. We now feel much more adept at designing and building our own APIs.
 
+Janne: My initial understanding of APIs was limited, and several things were hard for me to understand. This lead to a rocky start on my part for the project, but during the course many things became clearer and I was able to do my part. I would need to put more effort in the beginning of the project to understand everything going on.
 ## Comments about the project
 
 ---
